@@ -167,12 +167,6 @@ If something looks broken:
 
 # 📌 Credits
 
-- JaKooLit Hyprland base
+- JaKooLit and ALNOS XEN Hyprland base
 - Custom modifications by AhmadHasSwag
 - Random PNG Fastfetch system
-
-
-
-
-
-
