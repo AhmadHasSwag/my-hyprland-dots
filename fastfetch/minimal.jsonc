@@ -1,0 +1,39 @@
+{
+  "logo": {
+    "type": "kitty",
+    "source": "~/.config/fastfetch/logo/anime.png",
+    "width": 30,
+    "height": 15
+  },
+
+  "display": {
+    "separator": "  →  "
+  },
+
+  "modules": [
+    {
+      "type": "os",
+      "key": "DISTRO",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "wm",
+      "key": "WM",
+      "format": "{name} {version}"
+    },
+    {
+      "type": "host",
+      "key": "SYSTEM"
+    },
+    {
+      "type": "cpu"
+    },
+    {
+      "type": "gpu"
+    },
+    {
+      "type": "colors",
+      "paddingLeft": 2
+    }
+  ]
+}
