@@ -170,3 +170,9 @@ If something looks broken:
 - JaKooLit Hyprland base
 - Custom modifications by AhmadHasSwag
 - Random PNG Fastfetch system
+
+
+
+
+
+
